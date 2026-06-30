@@ -1,0 +1,73 @@
+{
+	"bsonType": "object",
+	"required": ["tableNo", "openid", "goodsList", "totalPrice", "orderNo"],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"tableNo": {
+			"bsonType": "string",
+			"description": "餐桌号"
+		},
+		"openid": {
+			"bsonType": "string",
+			"description": "用户唯一标识"
+		},
+		"goodsList": {
+			"bsonType": "array",
+			"description": "商品数组",
+			"items": {
+				"bsonType": "object",
+				"properties": {
+					"image": {
+						"bsonType": "string",
+						"description": "商品图片"
+					},
+					"name": {
+						"bsonType": "string",
+						"description": "商品名称"
+					},
+					"price": {
+						"bsonType": "double",
+						"description": "商品单价"
+					},
+					"number": {
+						"bsonType": "int",
+						"description": "商品数量"
+					}
+				}
+			}
+		},
+		"totalPrice": {
+			"bsonType": "double",
+			"description": "订单总金额"
+		},
+		"remark": {
+			"bsonType": "string",
+			"description": "用户备注"
+		},
+		"peopleNum": {
+			"bsonType": "int",
+			"description": "用餐人数"
+		},
+		"orderNo": {
+			"bsonType": "string",
+			"description": "自定义唯一订单编号"
+		},
+		"status": {
+			"bsonType": "int",
+			"description": "订单状态 0=待支付 1=已完成支付",
+			"enum": [0, 1]
+		},
+		"createTime": {
+			"bsonType": "timestamp",
+			"description": "下单时间"
+		}
+	}
+}

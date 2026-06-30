@@ -1,0 +1,7 @@
+# uni-app专属忽略
+unpackage/
+.uni-app/
+node_modules/
+*.log
+.DS_Store
+.vscode/

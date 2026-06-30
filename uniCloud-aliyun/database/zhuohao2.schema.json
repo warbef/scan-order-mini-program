@@ -1,0 +1,39 @@
+{
+	"bsonType": "object",
+	"required": ["table_no"],
+	"permission": {
+		"read": true,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"table_no": {
+			"bsonType": "string",
+			"description": "桌号",
+			"trim": "both"
+		},
+		"qrcode": {
+			"bsonType": "string",
+			"description": "点餐二维码图片的云存储 fileID"
+		},
+		"qrcode_url": {
+			"bsonType": "string",
+			"description": "点餐二维码临时访问 URL"
+		},
+		"scene": {
+			"bsonType": "string",
+			"description": "小程序码 scene 参数值，用于扫码后获取桌号"
+		},
+		"create_time": {
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"forceDefaultValue": {
+				"$env": "now"
+			}
+		}
+	}
+}
